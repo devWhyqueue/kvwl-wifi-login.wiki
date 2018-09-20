@@ -1,3 +1,3 @@
 ## Domain model (UML)
 
-## Project file (StarUML)
+### Project file (StarUML)
