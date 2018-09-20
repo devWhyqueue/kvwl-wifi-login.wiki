@@ -1,3 +1,3 @@
-## UML diagram
+## Domain model (UML)
 
-## StarUML file
+## Project file (StarUML)
